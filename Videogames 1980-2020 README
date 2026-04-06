@@ -1,0 +1,34 @@
+# Análisis de Ventas de Videojuegos (1980–2020)
+
+Análisis exploratorio de datos sobre ventas globales de videojuegos 
+utilizando Python, MySQL y librerías de visualización.
+
+## Tecnologías utilizadas
+
+- Python
+- MySQL
+- Pandas
+- Seaborn
+- Matplotlib
+- SQLAlchemy
+- Jupyter Notebook
+
+## Dataset
+
+Dataset obtenido de [Kaggle](https://www.kaggle.com/) con registros 
+de ventas de videojuegos entre 1980 y 2020, incluyendo información 
+sobre género, plataforma, publisher y ventas por región.
+
+## Análisis realizados
+
+- Ventas totales globales por género
+- Comparación de ventas por región (NA, EU, JP)
+- Top 10 juegos más vendidos
+- Evolución de ventas a lo largo del tiempo
+
+## Cómo ejecutar
+
+1. Clonar el repositorio
+2. Importar el dataset en MySQL
+3. Configurar la conexión en el notebook
+4. Ejecutar las celdas en orden
